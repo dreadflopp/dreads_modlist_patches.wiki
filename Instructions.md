@@ -1,4 +1,3 @@
-# Instructions
 1. Install STEP SE: Core.
 2. Install xEdit https://www.nexusmods.com/skyrimspecialedition/mods/164 and add it as an executable.
 3. Install my mod list and place the mods after the STEP guide, letting my listed mods overwrite the STEP guide and DynDOLOD resources. When you install mods, always install the main file and update files if you are not explicitly told not to.
