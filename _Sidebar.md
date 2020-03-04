@@ -1,4 +1,5 @@
-[[Home]]
-[[Introduction]]
-[[Instructions]]
-[[Mod list]]
+# Navigation
+* [[Home]]
+* [[Introduction]]
+* [[Instructions]]
+* [[Mod list]]
