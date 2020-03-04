@@ -1,1 +1,1 @@
-Welcome to Dread's modlist. [[Start here|Introduction]]
+Welcome to Dread's modlist. [Start here.](https://github.com/dreadflopp/dreads_modlist_patches/blob/master/README.md)
