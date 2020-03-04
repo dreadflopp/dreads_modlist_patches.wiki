@@ -1,1 +1,1 @@
-Welcome to Dread's modlist. [[Start here|Introduction]] or use the side menu to navigate.
+Welcome to Dread's modlist. [[Start here|Introduction]]
